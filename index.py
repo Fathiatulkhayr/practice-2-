@@ -1,0 +1,1 @@
+print("my sucess is only with allah\n", "allah is the best of all creators")
